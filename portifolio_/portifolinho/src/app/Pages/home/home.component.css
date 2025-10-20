@@ -1,0 +1,88 @@
+
+.info{
+  background-image: url('../../../../public/assents/fundo.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display:flex ;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.nome{
+    margin: 40px auto;
+    margin-top: 10vh
+}
+
+.breveDescri {
+  color: #9445A9;
+  font-size: 3vh;
+  width: 90vh;
+  margin: 40px auto;
+  text-align: center; 
+  white-space: normal; 
+  word-wrap: break-word; 
+}
+.cards{
+  padding-top: 3vh;
+  display: flex;
+  align-items: center;
+  gap: 15vh;
+}
+
+.projetos{
+  width: 40vh;
+  margin: 40px auto;
+  transition: box-shadow 0.1s ease;
+}
+
+.projetos:hover{
+   transform: translateY(-10px);
+   filter: drop-shadow(0 0px 10px rgba(124, 124, 124, 0.5));
+   
+}
+.sobreMin{
+  width: 40vh;
+  margin: 40px auto;
+   transition: box-shadow 0.1s ease;
+}
+
+.sobreMin:hover{
+ transform: translateY(-10px);
+  filter: drop-shadow(0 0px 10px rgba(124, 124, 124, 0.5));
+
+}
+
+.SoftCards {
+  align-items: center;
+
+}
+
+.card1{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vh;
+}
+
+.card2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vh;
+  margin-top: 3vh;
+}
+
+
+.MeusProjetos{
+  margin-top: 20vh;
+}
+
+.projetinhos{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10vh;
+}
